@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW | Premium Collection</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#home" class="logo">BMW<span>.</span></a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#models">Models</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#models" class="nav-btn">Explore BMW ↗</a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">THE ULTIMATE DRIVING MACHINE</p>
+    <h1>DRIVE YOUR<br><span>OWN STORY.</span></h1>
+    <p class="hero-text">
+      Discover the world of BMW. Performance, luxury
+      and innovation in every detail.
+    </p>
+    <a href="#models" class="main-btn">Explore Models →</a>
+  </div>
+
+  <div class="hero-bottom">
+    <span>EST. 1916</span>
+    <span>BMW — SHEER DRIVING PLEASURE</span>
+    <span>01 / 08</span>
+  </div>
+</section>
+
+<section class="models-section" id="models">
+  <div class="section-top">
+    <div>
+      <p class="eyebrow">FIND YOUR BMW</p>
+      <h2>OUR <span>COLLECTION.</span></h2>
+    </div>
+    <p class="section-description">
+      Eight iconic models. One extraordinary experience.
+    </p>
+  </div>
+
+  <div class="carousel-controls">
+    <span class="counter" id="counter">01 / 08</span>
+    <div class="arrows">
+      <button id="prevBtn">←</button>
+      <button id="nextBtn">→</button>
+    </div>
+  </div>
+
+  <div class="carousel-window">
+    <div class="carousel-track" id="carouselTrack"></div>
+  </div>
+
+  <div class="carousel-progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85" alt="BMW">
+  </div>
+
+  <div class="about-content">
+    <p class="eyebrow">MORE THAN A CAR</p>
+    <h2>BUILT FOR<br><span>EMOTION.</span></h2>
+    <p>
+      BMW combines iconic design, advanced engineering
+      and pure driving pleasure. Every detail is designed
+      to make every journey unforgettable.
+    </p>
+    <a href="#models" class="main-btn">Discover More →</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-heading">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>LET'S <span>TALK.</span></h2>
+    <p>Have a question? Send us a message.</p>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <h3>Contact Information</h3>
+      <p>We are ready to help you discover your BMW.</p>
+
+      <a href="mailto:your@email.com">✉ your@email.com</a>
+      <a href="tel:+998901234567">☎ +998 90 123 45 67</a>
+      <a href="#home">⌂ Tashkent, Uzbekistan</a>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="userName" placeholder="Your name" required>
+      <input type="email" id="userEmail" placeholder="Your email" required>
+      <input type="text" id="userSubject" placeholder="Subject" required>
+      <textarea id="userMessage" placeholder="Your message..." required></textarea>
+      <button type="submit" class="main-btn">Send Message →</button>
+      <p id="formStatus"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">BMW<span>.</span></div>
+  <p>Sheer Driving Pleasure.</p>
+  <div class="footer-line"></div>
+  <div class="footer-bottom">
+    <span>© 2026 BMW Clone Demo · Photos: Wikimedia Commons</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
